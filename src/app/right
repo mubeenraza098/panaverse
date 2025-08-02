@@ -1,0 +1,108 @@
+ {/* right  */}
+      <div className={`md:w-[600px] md:h-[591px]  relative  `}>
+        
+        <div className={`absolute bottom- left-16 w-[500px] h-[400px] bg-sky-200 rounded-md flex items-center justify-center -z-10`}>
+          <Image
+            src={"/assests/hero.png"}
+            width={322}
+            height={591}
+            alt="herosextion"
+            className={`md:w-[400px] md:h-[500px] mb-40 mx-auto`}
+          />
+        </div>
+
+        <div className="relative z-10">
+
+        {/* 1st */}
+        <div
+          className={`w-[220px] h-[75px] mt-5 flex items-center p-2 gap-3 bg-[#FFFFFFB2] drop-shadow-md rounded-md`}
+        >
+          {/* image  */}
+          <div
+            className={` relative  w-[54px] h-[54px] rounded-full bg-[#05C19C]`}
+          >
+            <Image
+              src={"/assests/person.png"}
+              alt="person"
+              width={59}
+              height={59}
+              className={`  mx-auto absolute -top-1 rounded-full h-[59px] w-[59px]`}
+            />
+          </div>
+          {/* image end */}
+
+          {/* text  */}
+          <div>
+            <h2
+              className={`${manrop.className} font-extrabold text-[18px] text-[#00616C]`}
+            >
+              Hamzah Syed
+            </h2>
+            <div className={`flex gap-1 text-yellow-300`}>
+              <IoStar />
+              <IoStar />
+              <IoStar />
+              <IoStar />
+              <IoStar />
+            </div>
+          </div>
+          {/* text end */}
+        </div>
+
+        {/* 1st end */}
+
+        {/* 2nd */}
+        <div className={` flex justify-end`}>
+          <div
+            className={`w-[264px] h-[52px] flex items-center justify-center  bg-[#FFFFFFB2] drop-shadow-md rounded-md`}
+          >
+            <div
+              className={`w-[233px] h-[28px] flex items-center justify-between `}
+            >
+              <div
+                className={`w-[27px] h-[27px] flex items-center justify-center text-white text-[19px] rounded-full bg-radial from-[#00E1F0] from-60% to-[#0B4DD0] `}
+              >
+                <TiTick />
+              </div>
+              <h2
+                className={`${manrop.className} font-normal text-[18px] text-[#484848]`}
+              >
+                Earn While You Learn 🚀
+              </h2>
+            </div>
+          </div>
+        </div>
+        {/* 2nd end */}
+
+        {/* 3rd */}
+        <div
+          className={`w-[243px]  p-3 h-[172px] rounded-md bg-[#FFFFFFB2] drop-shadow-md`}
+        >
+          <div>
+            <h2
+              className={`${manrop.className} font-extrabold text-[18px] text-[#00616C]`}
+            >
+              Hamzah Syed
+            </h2>
+          </div>
+          <div className={`flex gap-1 text-yellow-300`}>
+            <IoStar />
+            <IoStar />
+            <IoStar />
+            <IoStar />
+            <IoStar />
+          </div>
+          <div className={`w-[217px] h-[102px]`}>
+            <p
+              className={`${manrop.className} text-[14px] font-normal text-[#4A5B5C]`}
+            >
+              I had an amazing experience learning at this institute, the
+              professors were extremely knowledgeable and supportive. 🤗😊
+            </p>
+          </div>
+        </div>
+        {/* 3rd end */}
+        </div>
+
+      </div>
+      {/* right end */}
